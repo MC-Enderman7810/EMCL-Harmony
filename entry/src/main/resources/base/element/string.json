@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "EMCL Harmony Launcher 主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "EMCL Harmony Launcher"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "EMCL"
+    }
+  ]
+}
